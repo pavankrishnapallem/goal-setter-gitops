@@ -10,7 +10,7 @@ spec:
 
   source:
     repoURL: https://github.com/pavankrishnapallem/goal-setter-gitops
-    targetRevision: main
+    targetRevision: newconfig
     path: helm/goal-setter-app
 
     helm:
