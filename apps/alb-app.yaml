@@ -11,7 +11,7 @@ spec:
   source:
     repoURL: https://aws.github.io/eks-charts
     chart: aws-load-balancer-controller
-    targetRevision: "release-3.5"
+    targetRevision: "3.6.3"
     helm:
       releaseName: aws-load-balancer-controller
       values: |
